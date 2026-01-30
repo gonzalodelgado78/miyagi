@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+ body{
+    height: 100vh;
+ }
+.titulomovil{
+    background-color: white;
+    color: blue;
+    height: 20%;
+}
+titulodesktop{
+    display: none;
+   
+}
+
+.imagenmovil{
+    display: block;
+    height: 80%;
+    
+}
+
+.imagendesktop{
+    display: none;
+}
+@media screen and (min-width: 30rem){
+    .titulomovil{
+        display: none;
+
+    }
+    .imagenmovil{
+        display: none;
+    }
+
+    .titulodesktop{
+        display: block;
+        height: 20%;
+        color: white;
+        background-color: blueviolet;
+
+    }
+    .imagendesktop{
+        display: block;
+        height: 80%;
+    }
+}
